@@ -1,0 +1,3 @@
+vmName: test-vm-3
+repoURL: 'https://github.com/benjphipps/test-3-vm.git'
+requestedBy: 'user:default/benjphipps'
